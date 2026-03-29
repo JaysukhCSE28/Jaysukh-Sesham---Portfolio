@@ -1,0 +1,28 @@
+/* 1. Define your specific palette */
+:root {
+  --space-black: #222831;
+  --dark-grey: #393E46;
+  --teal-accent: #00ADB5;
+  --off-white: #EEEEEE;
+}
+
+/* 2. Set the foundation */
+body {
+  background-color: var(--space-black);
+  color: var(--off-white);
+  font-family: 'Inter', sans-serif; /* Clean, non-academic */
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* 3. Global Link Style */
+a {
+  color: var(--teal-accent);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  opacity: 0.8;
+}
